@@ -1,0 +1,7 @@
+# Same as the family: the GitHub repo carries only the README and its images.
+*
+!.gitignore
+!README.md
+!docs/
+!docs/readme/
+!docs/readme/**
