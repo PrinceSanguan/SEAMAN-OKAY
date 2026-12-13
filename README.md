@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Works-Offline-0A6B4E?style=for-the-badge" alt="Works offline">
 </p>
 
-<h3 align="center">Review, COLREG, 22 calculators, offline maps and your own records. For seafarers, on your phone.</h3>
+<h3 align="center">Exam reviewers, COLREG, 24 calculators, offline maps and your own records. For seafarers, on your phone.</h3>
 
 <p align="center">
   For cadets, ratings and officers, on board or at home, and for anyone getting ready for an exam.<br>
@@ -22,22 +22,22 @@
 
 | Where will you use it? | Get it here |
 |---|---|
-| 📱 **Android phone or tablet** | [**Seaman-Okay 1.0.0**](https://github.com/PrinceSanguan/SEAMAN-OKAY/releases/latest): tap `Seaman-Okay-1.0.0.apk` under **Assets** |
+| 📱 **Android phone or tablet** | [**Seaman-Okay 1.1.0**](https://github.com/PrinceSanguan/SEAMAN-OKAY/releases/latest): tap `Seaman-Okay-1.1.0.apk` under **Assets** |
 
-> **Tagalog:** Buksan ang link sa **Chrome** (hindi sa loob ng Facebook o Messenger), i-tap ang `Seaman-Okay-1.0.0.apk`, tapos **Install**. Kapag sinabi ng phone na bawal, i-on ang **"Allow from this source"** at i-tap ulit ang Install. Libre ito, walang ads, walang account, at gumagana kahit walang signal sa gitna ng dagat.
+> **Tagalog:** Buksan ang link sa **Chrome** (hindi sa loob ng Facebook o Messenger), i-tap ang `Seaman-Okay-1.1.0.apk`, tapos **Install**. Kapag sinabi ng phone na bawal, i-on ang **"Allow from this source"** at i-tap ulit ang Install. Libre ito, walang ads, walang account, at gumagana kahit walang signal sa gitna ng dagat.
 
 ## Why Seaman-Okay
 
 - **Made for life at sea.** Everything works with no signal: the review, the rules, the calculators, the maps and your records. The only thing it does online is check GitHub for a new version.
-- **Study anywhere.** A Ropework quiz with a timed mock exam, the full COLREG with lights, shapes and sound signals to study and quiz, and a library from navigation to first aid.
-- **The maths of the bridge and the cargo office.** 22 calculators, from great circle sailing and CPA to squat, draft survey and the ASTM 54 tables for tankers.
+- **Study anywhere.** Seven exam reviewers (2,043 questions, each with the reason behind the answer), from Basic Training to management level, with a timed mock exam and printable test papers. Plus the full COLREG with lights, shapes and sound signals to study and quiz, and a library from navigation to first aid.
+- **The maths of the bridge and the cargo office.** 24 calculators, from great circle sailing and CPA to squat, draft survey, the ASTM tables and a full cargo sheet for tankers.
 - **Your papers, on time.** Certificates coloured by expiry, with the scan attached and an alert 90, 30, 14 and 7 days before they run out.
 - **Your contract and your pay.** Sea service with the days left on your contract, a salary wallet, expenses by month, and what you still owe.
 - **Your data stays with you.** Records are kept on your phone only. No sign-up, no ads, no tracking.
 - **Tagalog or English,** dark or light, with bigger text if you want it.
 
 <p align="center">
-  <img src="docs/readme/features.png" alt="Seaman-Okay features: review, COLREG, library, ropework, e-TRB, checklists, ICS flags, 22 calculators, offline maps, route converter, engine room, reference, certificates, sea service, salary and expenses, reminders, file compressor, fitness, Faith on Watch, 100% free" width="100%">
+  <img src="docs/readme/features.png" alt="Seaman-Okay features: 7 exam reviewers, COLREG, library, ropework, e-TRB, checklists, ICS flags, 24 calculators, offline maps, route converter, engine room, reference, certificates, sea service, salary and expenses, reminders, file compressor, fitness, Faith on Watch, 100% free" width="100%">
 </p>
 
 ## Screenshots
@@ -58,7 +58,9 @@
 
 | | |
 |---|---|
-| 📝 **Review** | The Ropework quiz (62 questions) four ways: **Sanayan** (practice, with the answer right away), **Halo-halo** (mixed), **Mock exam** (1 minute a question, 70% to pass, with a score) and **Flashcards**. **Mga mali ko** brings back the ones you missed; star a question to save it; search every question. |
+| 📝 **Exam reviewers** | Seven reviewers with 2,043 questions, sorted by STCW competence: **Basic Training** (213), **Deck OIC-NW** (408), **Engine OIC-EW** (352), **GMDSS GOC** (217), **Tanker, oil and chemical** (233), **Deck Management** (337) and **Engine Management** (283). Every question has a **Bakit?** (Why?) that explains the answer. |
+| 📝 **Review** | Every reviewer, and the Ropework quiz (62 questions), five ways: **Sanayan** (practice, with the answer right away), **Halo-halo** (mixed), **Mock exam** (1 minute a question, 70% to pass, with a score), **Flashcards** and **Test paper**. **Mga mali ko** brings back the ones you missed; star a question to save it; search every question. |
+| 🖨️ **Test paper** | Make an A4 PDF to print or share: 10, 20, 50, 100 or all the questions, mixed or in order, with the A–D choices shuffled, and an answer key on the last page (with the reasons, if you want them). |
 | ⚓ **COLREG** | Rules 1 to 41 and the Annexes to read. Cards for lights, day shapes and sound signals to study or quiz. **Sino ang iiwas?** (Who gives way?): 17 situations from Rules 6 to 19, and a mixed test of all four. |
 | 📚 **Aklatan (Library)** | Navigation, Stability, Meteorology, GMDSS, Signal Flags, Safety, Engine Room, Ship Management, Maritime English, and Health & First Aid, with diagrams. Ropework with its quiz, and the 40 ICS flags with their meaning and Morse. |
 | 📄 **My PDFs** | Open your own PDF books, manuals and reviewers inside the app. They are read from where they are on your phone (nothing is copied), and each one opens at the last page you read. |
@@ -70,7 +72,7 @@
 | | |
 |---|---|
 | 🧭 **Calculators** | Rhumb line and great circle sailing, DR, ETA and voyage, CPA/TCPA, compass and gyro error, sight reduction, distance to the horizon, blind distance, true wind, dew point, squat, GM from the roll period, propeller slip, draft survey, FWA/DWA and bunkers. Your last inputs stay. |
-| 🛢️ **Tanker cargo** | ASTM tables 54A, 54B, 54C and 54D (VCF, m³ at 15 °C, tonnes, barrels), cargo compatibility from the US Coast Guard chart (46 CFR Part 150) that warns when two cargoes must not mix and lists the exceptions to check, the most cargo you can load, and tank table interpolation (with trim). |
+| 🛢️ **Tanker cargo** | ASTM tables 54A, 54B, 54C and 54D (VCF, m³ at 15 °C, tonnes, barrels) and the 60 °F tables 6A, 6B, 6D, 24A, 24B and 24D (API or relative density, barrels at 60 °F, long tons). A **cargo sheet** for many tanks: TOV, free water, GOV, VCF, GSV, NSV and metric tonnes in air and in vacuum, long tons and barrels, with totals, shared as text. Cargo compatibility from the US Coast Guard chart (46 CFR Part 150) that warns when two cargoes must not mix and lists the exceptions to check, the most cargo you can load, and tank table interpolation (with trim). |
 | 🗺️ **Offline maps** | ECA, MARPOL Special Areas, PSSA, NAVAREA, NAVTEX, IALA regions and load line zones on the app's own chart, with ports when you zoom in. **Point to point** (great circle and rhumb line distance, course and time) and **Saang area ako?** (Which area am I in?). |
 | 🧾 **Route converter** | Open an RTZ route from the ECDIS, see the course and distance of every leg, and save or share it as CSV, GPX, TXT or an A4 PDF. |
 | 📖 **Reference** | Units and coordinates, Morse, world time, the Beaufort scale with photos of the sea, CATZOC, 7,281 ports, flags of the world, and IMDG classes and segregation. |
@@ -99,7 +101,7 @@
 
 ### Good to know
 
-- **It is not a full board-exam reviewer.** The question bank is Ropework (62 questions), plus the COLREG quizzes. The Library has reading topics from navigation to first aid.
+- **The exam reviewers are practice questions written for Seaman-Okay** from the STCW competences. They are not the official exam papers, and rules change: check against the current conventions and your training centre.
 - **No SOLAS, MARPOL, IMDG Code or ISGOTT texts.** Those are paid books. If you have your own PDF copy, open it in **My PDFs**.
 - **Point to point is a straight line** on the chart (great circle or rhumb line), not a sea route around land.
 - **For study and reference only.** It doesn't replace the official publications, your Training Record Book, or the orders of your master and your company.
@@ -108,7 +110,7 @@
 
 ### On a phone
 
-1. **Open this page in Chrome** (not inside Facebook or Messenger). Open the [latest release](https://github.com/PrinceSanguan/SEAMAN-OKAY/releases/latest) and tap **Seaman-Okay-1.0.0.apk** under **Assets**.
+1. **Open this page in Chrome** (not inside Facebook or Messenger). Open the [latest release](https://github.com/PrinceSanguan/SEAMAN-OKAY/releases/latest) and tap **Seaman-Okay-1.1.0.apk** under **Assets**.
 2. **Open the file** when it finishes downloading. If Android asks, allow Chrome to **install unknown apps**. Every app installed from outside the Play Store needs this once.
 3. If **Google Play Protect** shows a warning, tap **More details → Install anyway**.
 4. **Open Seaman-Okay.** A thank-you card shows the first time only. Then tap **Buksan ang review** on Home, or look around the tabs: **Home · Review · Aklatan · Gamit · Iba pa**.
@@ -122,7 +124,7 @@ Download it while you still have signal (in port or at home). After that, it wor
 | ✅ **Android 7.0 or newer** | Phones and tablets |
 | ❌ **Not on** | iPhone, iPad, or Android 6 and older |
 | 📶 **Internet** | Not needed. Used only to check GitHub for a new version (you can switch that off) |
-| 💾 **Space** | About 8.4 MB to download, plus your records |
+| 💾 **Space** | About 8.7 MB to download, plus your records |
 
 ## Privacy
 
